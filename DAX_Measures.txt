@@ -1,0 +1,6 @@
+Total Customers = DISTINCTCOUNT(customer_segments[Customer_ID])
+Average Order Value = AVERAGE(customer_segments[Avg_Order_Value_INR])
+Average Purchases = AVERAGE(customer_segments[Purchases_Last_12M])
+Average Customer Income = AVERAGE(customer_segments[Annual_Income_INR])
+At-Risk Customers = CALCULATE([Total Customers], customer_segments[Segment] = "At-Risk Customers")
+Segment Revenue Proxy = SUMX(customer_segments, customer_segments[Purchases_Last_12M] * customer_segments[Avg_Order_Value_INR])
