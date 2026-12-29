@@ -203,7 +203,7 @@ Read the full report here:
 
 ## 👤 Author
 
-**[Your Name]**  
+**Mithun**  
 Data Analytics Intern · Thiranex Internship — Task 02
 
 ---
